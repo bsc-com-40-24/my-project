@@ -1,0 +1,5 @@
+* commit d63b9631865147e46244a7aec5ff9fbbf509e4fd
+  Author: Wanangwa Nyirenda <bsc-com-40-24>
+  Date:   Thu Mar 5 17:43:50 2026 +0200
+  
+      Initial commit: add homepage HTML structure
